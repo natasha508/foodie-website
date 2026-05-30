@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Foodie<span>.</span></a>
+        <ul class="navbar">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#service">Service</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#app">App</a></li>
+            <li><a href="#contact">Contacts</a></li>
+        </ul>
+        <div class="header-icons">
+            <i class='bx bx-search' id="search-icon"></i>
+            <div class="cart-box">
+                <i class='bx bx-shopping-bag' id="cart-icon"></i>
+                <span class="cart-counter">0</span>
+            </div>
+            <i class='bx bx-menu' id="menu-icon"></i>
+        </div>
+    </header>
+
+    <div class="search-box">
+        <input type="search" id="search-input" placeholder="Search food here...">
+    </div>
+
+    <div class="cart">
+        <h2 class="cart-title">Your Cart</h2>
+        <div class="cart-content"></div>
+        <div class="total">
+            <div class="total-title">Total:</div>
+            <div class="total-price">$0.00</div>
+        </div>
+        <div class="cart-buttons">
+            <button type="button" class="btn" id="close-cart">Close</button>
+            <button type="button" class="btn btn-checkout">Check out</button>
+        </div>
+    </div>
+
+    <section class="home" id="home">
+        <div class="home-text">
+            <h1>Enjoy Your <br> Delicious <span>Food</span></h1>
+            <p>We will fill your tummy with delicious <br> food with fast delivery.</p>
+            <div class="home-btns">
+                <a href="#menu" class="btn">Order now</a>
+                <div class="social">
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                    <a href="#"><i class='bx bxl-google'></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="home-img">
+            <img src="images/fast delivery.jpeg" alt="Delivery Boy">
+        </div>
+    </section>
+
+    <section class="services" id="service">
+        <div class="heading">
+            <span>How Does It Work?</span>
+        </div>
+        <div class="services-container">
+            <div class="s-box">
+                <img src="images/order now.jpeg" alt="">
+                <h3>Easy To Order</h3>
+                <p>You only need a few steps in ordering food</p>
+            </div>
+            <div class="s-box">
+                <img src="images/fast delivey icon.jpeg" alt="">
+                <h3>Fast Delivery</h3>
+                <p>Delivery that is always on time even faster</p>
+            </div>
+            <div class="s-box">
+                <img src="images/best quality.jpeg" alt="">
+                <h3>Best Quality</h3>
+                <p>Not only fast, for us quality is also number one</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu" id="menu">
+        <div class="heading">
+            <span>OUR MENU</span>
+            <h2>The Most Popular</h2>
+        </div>
+        <div class="menu-container">
+            <div class="box">
+                <div class="box-img">
+                    <img src="images/burger.jpeg" alt="Burger" class="product-img">
+                </div>
+                <h3 class="product-title">Double Beef Burger</h3>
+                <span class="price">$9.67</span>
+                <button class="btn add-cart">Add to Cart</button>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="images/pizza.jpeg" alt="Pizza" class="product-img">
+                </div>
+                <h3 class="product-title">Veggie Pizza</h3>
+                <span class="price">$10.99</span>
+                <button class="btn add-cart">Add to Cart</button>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="images/fried chicken.jpeg" alt="Chicken" class="product-img">
+                </div>
+                <h3 class="product-title">Fried Chicken</h3>
+                <span class="price">$13.45</span>
+                <button class="btn add-cart">Add to Cart</button>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="images/chiken-roll.jpeg" alt="Roll" class="product-img">
+                </div>
+                <h3 class="product-title">Chicken Roll</h3>
+                <span class="price">$7.50</span>
+                <button class="btn add-cart">Add to Cart</button>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="images/sandwish.jpeg" alt="Sandwich" class="product-img">
+                </div>
+                <h3 class="product-title">Sub Sandwich</h3>
+                <span class="price">$6.99</span>
+                <button class="btn add-cart">Add to Cart</button>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="images/seagamha.jpeg" alt="Lasagna" class="product-img">
+                </div>
+                <h3 class="product-title">Chicken Lasagna</h3>
+                <span class="price">$16.99</span>
+                <button class="btn add-cart">Add to Cart</button>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="images/spagtesss.jpeg" alt="Spaghetti" class="product-img">
+                </div>
+                <h3 class="product-title">Itallian Spaghetti</h3>
+                <span class="price">$7.65</span>
+                <button class="btn add-cart">Add to Cart</button>
+            </div>
+            <div class="box">
+                <div class="box-img">
+                    <img src="images/springroll.jpeg" alt="Spring Roll" class="product-img">
+                </div>
+                <h3 class="product-title">Spring Roll</h3>
+                <span class="price">$9.31</span>
+                <button class="btn add-cart">Add to Cart</button>
+            </div>
+            <div class="no-results">No food items found!</div>
+        </div>
+    </section>
+
+    <!-- REVIEW SECTION --> 
+    <section class="reviews" id="reviews">
+        <div class="reviews-container">
+            <div class="reviews-img">
+                <img src="images/food with phone.jpeg" alt="Delivery Boy">
+            </div>
+            <div class="reviews-text">
+                <span>OUR REVIEWS</span>
+                <h2>What They Say?</h2>
+                <div class="review-box">
+                    <div class="review-profile">
+                        <img src="images/profile 1.jpeg" alt="Guy Hawkins">
+                        <h3>Guy Hawkins</h3>
+                    </div>
+                    <div class="stars">
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                    </div>
+                    <p>Foodie is the best. Besides the many delicious meals, the service is also very good, especially very fast delivery. I highly recommend Foodie to you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMPLE WAY TO ORDER FOOD WALA SECTION -->
+    <section class="app" id="app">
+        <div class="app-container">
+            <div class="app-text">
+                <span>OUR APPLICATION</span>
+                <h2>Simple Way To <br> Order Your Food</h2>
+                <p>Discover food wherever and whenever <br> and get your food delivered quickly.</p>
+                <a href="#" class="btn">Get the App</a>
+            </div>
+            <div class="app-img">
+                <img src="images/ORDER IN moblie.jpeg" alt="Mobile App">
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="heading">
+            <span>OUR SUBSCRIBE</span>
+            <h2>Subscribe To Our Newsletter</h2>
+        </div>
+        <p>We recommend you to subscribe our newspaper, drop your email <br> below to get daily update about us.</p>
+        <form class="newsletter-box">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn">Subscribe</button>
+        </form>
+    </section>
+
+    <section class="footer" id="contact">
+        <div class="footer-box">
+            <h3>Foodie<span>.</span></h3>
+            <p>We will fill your tummy with delicious <br> food with fast delivery.</p>
+            <div class="social">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="#"><i class='bx bxl-twitter'></i></a>
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+            </div>
+        </div>
+        <div class="footer-box">
+            <h3>Popular</h3>
+            <li><a href="#">Double Beef Burger</a></li>
+            <li><a href="#">Veggie Pizza</a></li>
+            <li><a href="#">Fried Chicken</a></li>
+            <li><a href="#">Italian Spaghetti</a></li>
+        </div>
+        <div class="footer-box">
+            <h3>Partner with us</h3>
+            <li><a href="#">Become a Partner</a></li>
+            <li><a href="#">Become a Rider</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">About Us</a></li>
+        </div>
+        <div class="footer-box">
+            <h3>Support</h3>
+            <li><a href="#">Account</a></li>
+            <li><a href="#">Support Center</a></li>
+            <li><a href="#">Feedback</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </div>
+    </section>
+
+    <div class="copyright">
+        <p>&#169; Foodie 2026 All Rights Reserved.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+           
